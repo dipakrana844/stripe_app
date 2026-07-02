@@ -4,6 +4,14 @@ An enterprise-ready Flutter mobile application integrated with Stripe's official
 
 ---
 
+## 📸 Screenshots
+
+| Home Checkout Screen | Payment History Screen |
+| :---: | :---: |
+| ![Home Screen](ss/home.jpg) | ![Payment History Screen](ss/history.jpg) |
+
+---
+
 ## 📱 Features
 
 - **Clean Architecture & SOLID Principles**: Clearly decoupled modules separating Presentation (BLoC & UI), Domain (Entities, Repositories, Use Cases), and Data (Models, Data Sources, API Services) layers.
